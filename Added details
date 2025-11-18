@@ -1,0 +1,12 @@
+#personal details.
+name = "Pujitha"
+age = "21"
+city = "Bhimavaram"
+hobbies = ["coding", "music", "playing"]
+
+print("____personal details___")
+print(f"Name :{name}")
+print(f"Age :{age}")
+print(f"City :{city}")
+print(f"Hobbies " + ", ".join(hobbies))
+print("________________________________")
